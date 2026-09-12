@@ -1,5 +1,7 @@
 # GT Analytics
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/gauravtiwari)
+
 Self-hosted, cookieless web analytics running entirely on Cloudflare.
 <img width="1720" height="1018" alt="89582" src="https://github.com/user-attachments/assets/0fb5ee11-b222-4f83-a95f-a6533d4a39e1" />
 
@@ -209,6 +211,16 @@ For production sites, define `GT_ANALYTICS_API_URL` and
 `GT_ANALYTICS_API_KEY` in `wp-config.php`. The site is determined by the key.
 The settings screen also supports storing the connection in the WordPress
 options table when constants are not practical.
+
+## Support This Project
+
+GT Analytics is my hard fork of Counterscale, and it runs cookieless analytics on your own Cloudflare account with realtime views, conversion tracking, campaign attribution and a WordPress dashboard. It is free and open source under the MIT license and I keep adding the features I need to run it across my own production sites.
+
+If GT Analytics showed you which search, social or AI referrals turned into conversions, you can buy me a coffee.
+
+<a href="https://buymeacoffee.com/gauravtiwari"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="50"></a>
+
+You can also star the repo or open an issue with the installer step that failed and the Wrangler output you saw.
 
 ## License
 
